@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Form Validation App</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<div class="theme-toggle">
+  <button id="modeBtn">🌙 Dark Mode</button>
+</div>
+
+<div class="container">
+
+  <h2>Registration Form</h2>
+
+  <div id="messageBox"></div>
+
+  <form id="myForm">
+
+    <label>Full Name *</label>
+    <input type="text" id="name" placeholder="Enter your name">
+
+    <label>Email *</label>
+    <input type="text" id="email" placeholder="user@example.com">
+
+    <label>Phone Number *</label>
+    <input type="text" id="phone" maxlength="10" placeholder="10 digit number">
+
+    <label>Password *</label>
+    <div class="password-box">
+      <input type="password" id="password" placeholder="Enter strong password">
+      <button type="button" id="togglePassword">Show</button>
+    </div>
+
+    <div id="strengthBox"></div>
+
+    <button type="submit" id="submitBtn">Submit</button>
+
+  </form>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
